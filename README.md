@@ -3,7 +3,8 @@
 一个为儿童设计的温柔故事网站，也是一份求职作品集项目。主角是一只戴蓝色星星围兜、喜欢读书的小熊。
 
 > 在线预览：<https://bear-story-nook-40766.app.workbuddy.host/?sharecode=W6PAJXYIA5>  
-> 源码仓库：<https://github.com/LKQ-create/bear-story-nook>
+> 源码仓库：<https://github.com/LKQ-create/bear-story-nook>  
+> 操作演示：[1 分 48 秒录屏](screenshots/demo.mp4)（含朗读、翻页、收藏与手机端演示）
 
 ---
 
@@ -89,6 +90,9 @@ python -m http.server 8765
 │   └── audio/<故事id>/p1..p5.mp3 # 每页朗读录音（6 篇 × 5 页）
 ├── tools/
 │   └── gen-audio.py        # 重新生成朗读音频与时间轴（改故事文案后运行）
+├── screenshots/            # 作品集截图与操作演示视频
+│   ├── 01-home.png ... 06-mobile-reader.png  # 关键页面截图
+│   └── demo.mp4            # 1 分 48 秒操作演示录屏
 ├── 素材/                    # 原始图片与生成过程素材
 └── generated-images/        # 生成过程素材
 ```
