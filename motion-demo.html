@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="指针驱动的小熊转身动画">
+  <title>指针驱动的小熊 · 小熊故事屋</title>
+  <link rel="stylesheet" href="css/motion-demo.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="demo-header">
+    <a class="demo-back" href="index.html#/home">← 回到故事屋</a>
+    <span class="demo-tag">交互实验</span>
+  </header>
+
+  <main class="demo-main">
+    <div class="demo-intro">
+      <h1>移动指针，小熊会转过来看你</h1>
+      <p>把鼠标在画面上左右移动，指针停在哪里，小熊就停在哪里。<br>触屏可直接拖动，键盘用 ← → 也能控制。</p>
+    </div>
+
+    <section class="motion-stage" id="motionStage" aria-label="指针驱动的小熊转身动画">
+      <video class="motion-video" id="motionVideo" muted playsinline preload="auto" poster="素材/motion/final/poster.png"></video>
+      <img class="motion-poster" id="motionPoster" src="素材/motion/final/poster.png" alt="小熊侧身读书的静态画面">
+      <div class="motion-hint" id="motionHint">← 移动指针 →</div>
+      <div class="motion-progress" aria-hidden="true"><span id="motionProgressFill"></span></div>
+    </section>
+
+    <div class="demo-status" id="demoStatus" role="status" aria-live="polite">正在准备动画…</div>
+  </main>
+
+  <script src="js/motion-demo.js"></script>
+</body>
+</html>

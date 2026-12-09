@@ -1,0 +1,31 @@
+# WorkBuddy 内部数据
+.workbuddy/
+*.genie
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 制作过程素材：体积大且与网站运行无关，不进仓库
+素材/*
+!素材/motion-head/
+!素材/cursor-star/
+
+# 小熊动画：只保留运行必需文件
+素材/motion-head/*
+!素材/motion-head/final/
+
+素材/motion-head/final/*
+!素材/motion-head/final/timeline.json
+!素材/motion-head/final/frames-webp/
+!素材/motion-head/final/motion-baked-desktop.mp4
+!素材/motion-head/final/poster.png
+!素材/motion-head/final/poster-alpha.png
+
+# 星星光标：只保留实际使用的图片
+素材/cursor-star/*
+!素材/cursor-star/star-cursor.png
+
+# 生成过程目录与诊断图
+generated-images/
+_diag.png

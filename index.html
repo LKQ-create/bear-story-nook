@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="小熊故事屋——每晚一个温柔故事，陪孩子慢慢长大。">
+  <meta name="author" content="董妍">
+  <script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+  <meta property="og:title" content="小熊故事屋 · 每晚一个温柔故事">
+  <meta property="og:description" content="一个为儿童设计的温柔故事网站，支持逐句朗读、翻页与收藏。">
+  <meta name="theme-color" content="#fbf7ef">
+  <title>小熊故事屋 · 每晚一个温柔故事</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%23b98d6d'/%3E%3Ccircle cx='28' cy='28' r='14' fill='%23b98d6d'/%3E%3Ccircle cx='72' cy='28' r='14' fill='%23b98d6d'/%3E%3Ccircle cx='50' cy='58' r='24' fill='%23f5e6d2'/%3E%3Ccircle cx='40' cy='50' r='4' fill='%234a3b32'/%3E%3Ccircle cx='60' cy='50' r='4' fill='%234a3b32'/%3E%3Ccircle cx='50' cy='62' r='5' fill='%234a3b32'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#/home" aria-label="小熊故事屋首页">
+        <span class="brand-mark" aria-hidden="true">🐻</span>
+        <span class="brand-text">小熊故事屋<span class="brand-sub">BEAR'S STORY NOOK</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="主导航">
+        <a href="#/home" data-route="home">首页</a>
+        <a href="#/library" data-route="library">故事库</a>
+        <a href="#/favorites" data-route="favorites">我的收藏</a>
+        <a href="#/about" data-route="about">关于我们</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#/favorites" class="fav-pill" title="查看收藏的故事">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.6-4.6-9.3-9C1.4 7.4 3.4 4 7 4c2 0 3.6 1.1 5 3 1.4-1.9 3-3 5-3 3.6 0 5.6 3.4 4.3 7.3-1.7 4.4-9.3 9-9.3 9z" fill="currentColor"/></svg>
+          <span id="favCount">0</span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="打开菜单" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-bear" aria-hidden="true">🐻</span>
+        <div>
+          <strong>小熊故事屋</strong>
+          <p>愿每个夜晚，都有一个温柔的故事陪你入睡。</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#/library">探索故事</a>
+        <a href="#/about">关于我们</a>
+        <a href="#/home">回到顶部</a>
+      </div>
+      <div class="footer-author">
+        <span>设计与开发：<b data-author="name"></b></span>
+        <span class="author-role" data-author="role"></span>
+        <span class="author-links" data-author="links"></span>
+      </div>
+      <p class="footer-copy">© 2026 小熊故事屋 · 用爱讲好每一个故事</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/vendor/gsap.min.js"></script>
+  <script src="js/vendor/Observer.min.js"></script>
+  <script src="js/hero-motion.js"></script>
+  <script src="js/star-cursor.js"></script>
+  <script src="js/flip-sound.js"></script>
+  <script src="js/author.js"></script>
+  <script src="js/stories.js"></script>
+  <script src="js/audio-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
