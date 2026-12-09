@@ -3,7 +3,7 @@
 一个为儿童设计的温柔故事网站，也是一份求职作品集项目。主角是一只戴蓝色星星围兜、喜欢读书的小熊。
 
 > 在线预览：https://bear-story-nook-40766.app.workbuddy.host/?sharecode=W6PAJXYIA5
-> 源码仓库：https://github.com/LKQ-create
+> 源码仓库：https://github.com/LKQ-create/bear-story-nook
 
 ---
 
