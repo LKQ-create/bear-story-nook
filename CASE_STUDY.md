@@ -1,7 +1,6 @@
 # 小熊故事屋 · 案例说明
 
-> 一个为儿童设计的睡前故事网站，也是我的求职作品集项目。  
-> |  |  |  |  |  |
+> 一个为儿童设计的睡前故事网站，也是我的求职作品集项目。
 
 > 在线预览：<https://bear-story-nook-40766.app.workbuddy.host/?sharecode=W6PAJXYIA5>　|　源码：<https://github.com/LKQ-create/bear-story-nook>
 
