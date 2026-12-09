@@ -4,7 +4,7 @@
 
 > 在线预览：<https://bear-story-nook-40766.app.workbuddy.host/?sharecode=W6PAJXYIA5>  
 > 源码仓库：<https://github.com/LKQ-create/bear-story-nook>  
-> 操作演示：[1 分 48 秒录屏](screenshots/demo.mp4)（含朗读、翻页、收藏与手机端演示）
+> 操作演示：[1 分 48 秒录屏](screenshots/demo.mp4)（首页、故事库筛选、朗读翻页、收藏与创作者介绍）
 
 ---
 
